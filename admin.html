@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Админ · Карта</title>
+  <link rel="stylesheet" href="/web/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar">
+      <strong>Режим:</strong>
+      <button data-mode="view">View</button>
+      <button data-mode="edit">Edit</button>
+      <button data-mode="route">Route</button>
+      <span class="sep"></span>
+      <span id="edit-controls">
+        <button data-tool="wall">Wall</button>
+        <button data-tool="erase">Erase</button>
+        <button data-tool="cost">Cost</button>
+        <input id="cost-value" type="number" min="1" max="20" value="3" style="width:56px" />
+        <button data-tool="poi">POI</button>
+        <span class="sep"></span>
+        <button id="undo">Undo</button>
+        <button id="redo">Redo</button>
+        <button id="clear">Clear</button>
+      </span>
+      <span class="sep"></span>
+      <span id="route-controls">
+        <button id="clear-route">Clear route</button>
+      </span>
+      <span class="sep"></span>
+      <button id="fit">Fit</button>
+      <span class="sep"></span>
+        <span>
+            Size:
+            <input id="map-width" type="number" min="1" max="500" value="12" style="width:64px" />
+            ×
+            <input id="map-height" type="number" min="1" max="500" value="8" style="width:64px" />
+            <button id="resize">Resize</button>
+        </span>
+      <span class="sep"></span>
+      <button id="import">Import JSON</button>
+      <button id="export">Export JSON</button>
+      <input id="import-file" type="file" accept="application/json" hidden />
+    </div>
+    <div id="canvas-wrap">
+      <canvas id="map" class="map"></canvas>
+      <div id="status"></div>
+    </div>
+  </div>
+  <script type="module" src="./web/admin.ts"></script>
+</body>
+</html>

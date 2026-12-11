@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "width": 12,
+  "height": 8,
+  "cells": [
+    [{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":true,"cost":1},{"walkable":false,"cost":1}],
+    [{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1},{"walkable":false,"cost":1}]
+  ],
+  "pois": [
+    { "id": "exit", "name": "Выход", "type": "exit", "position": { "x": 10, "y": 6 } }
+  ]
+}

@@ -1,0 +1,42 @@
+# зависимости
+node_modules/
+
+# сборка
+dist/
+build/
+out/
+.next/
+.vite/
+
+# кэши и временное
+.cache/
+.tmp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# окружение
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE
+.vscode/*
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# тестовое покрытие
+coverage/
+
+# tsbuildinfo
+*.tsbuildinfo

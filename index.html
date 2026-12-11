@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Карта</title>
+  <link rel="stylesheet" href="/web/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar">
+      <strong>Режим:</strong>
+      <button data-mode="route">Маршрут</button>
+      <button data-mode="view">Просмотр</button>
+      <span class="sep"></span>
+      <button id="clear-route">Сбросить маршрут</button>
+      <span class="sep"></span>
+      <button id="fit">Вписать</button>
+    </div>
+    <div id="canvas-wrap">
+      <canvas id="map" class="map"></canvas>
+      <div id="status"></div>
+      <div id="error" hidden></div>
+    </div>
+  </div>
+  <script type="module" src="./web/viewer.ts"></script>
+</body>
+</html>
